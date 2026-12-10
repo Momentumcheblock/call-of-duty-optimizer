@@ -1,0 +1,16 @@
+call-of-duty
+call-of-duty-windows
+call-of-duty-offline
+call-of-duty-tool
+call-of-windows
+call-of-offline
+call-of-tool
+warzone
+optimizer
+performance
+config-optimizer
+call-of-duty-graphics-settings
+call-of-duty-performance-presets
+call-of-duty-config-tweaker
+call-of-duty-optimizer
+call-of-duty-optimizer-windows
